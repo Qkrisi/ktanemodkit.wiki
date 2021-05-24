@@ -6,7 +6,7 @@ public class KMBombInfo : MonoBehaviour
 
 Can be used to query information about the bomb. (widgets, modules, time, etc.)
 
-There are extension methods in [[KMBombInfoExtensions]]
+There are extension methods in [[KMBombInfoExtensions]].
 
 ****
 
