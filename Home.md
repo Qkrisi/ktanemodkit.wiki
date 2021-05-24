@@ -38,3 +38,6 @@ Missions are pre-made bombs that players can run through the bomb binder.
 To create a misison, use `Keep Talking ModKit > Missions > Create new Mission`
 
 Keep in mind that a mission won't appear in the binder unless it's in a table of contents. In a table of contents, you can create a mission pack in the binder. To create one, use `Keep Talking ModKit > Missions > Create new Table of Contents`
+
+
+If you have any questions, feel free to ask them in either the [Keep Talking and Nobody Explodes](https://discord.gg/ktane) or the [KTaNE Modding](https://discord.gg/qzy7Gdz) Discord servers.

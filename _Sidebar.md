@@ -1,4 +1,5 @@
 ## [[Home]]
+* [[Manuals]]
 
 ## [[KMFramework]]
 * [[KMAudio]]
@@ -28,6 +29,17 @@
 * [[KMSoundOverride]]
 * [[KMStatusLightParent]]
 * [[KMWidget]]
+
+## [[Helper scripts]]
+* [[Easing]]
+* [[GeneralExtensions]]
+* [[KMBombInfoExtensions]]
+* [[KMBossModule]]
+* [[KMColorblindMode]]
+* [[KMRuleSeedable]]
+* [[PrivateWhenPlayingAttribute]]
+* [[ReadOnlyWhenPlayingAttribute]]
+* [[ReflectionHelper]]
 
 ## [KeepCoding](https://github.com/Emik03/KeepCoding/wiki)
 * [[KeepCoding Notes]]

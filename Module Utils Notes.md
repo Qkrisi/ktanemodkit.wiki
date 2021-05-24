@@ -11,3 +11,5 @@ In this modkit:
 -Derives from `ModuleScript` in [KeepCoding](https://github.com/Emik03/KeepCoding/wiki)
 
 -`Awake` has to be overridden with the `new` keyword instead of `override`
+
+-[[ReflectionHelper]] is separate
