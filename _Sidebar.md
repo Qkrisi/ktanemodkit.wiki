@@ -31,3 +31,6 @@
 
 ## [KeepCoding](https://github.com/Emik03/KeepCoding/wiki)
 * [[KeepCoding Notes]]
+
+## [Module Utils](https://github.com/Qkrisi/ktane-module-utils/wiki)
+* [[Module Utils Notes]]
