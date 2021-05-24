@@ -6,6 +6,8 @@ public class KMNeedyModule : MonoBehaviour
 
 Component for needy modules on the bomb.
 
+A module should have a [[KMSelectable]] component as well.
+
 ****
 
 ```cs

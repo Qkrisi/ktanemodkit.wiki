@@ -6,6 +6,8 @@ public class KMBombModule : MonoBehaviour
 
 Component for solvable modules on the bomb.
 
+A module should have a [[KMSelectable]] component as well.
+
 ****
 
 ```cs
