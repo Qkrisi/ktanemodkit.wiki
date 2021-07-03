@@ -189,7 +189,7 @@ Notifies the game that the children list has been updated.
 
 Selects the child (if) specified as the current selectable.
 
-CAUTION This is a very unreliable method, it's recommonded to add all the selectables to the module turning them off and on instead.
+**CAUTION** This is a very unreliable method, it's recommonded to add all the selectables to the module turning them off and on instead.
 
 ****
 
