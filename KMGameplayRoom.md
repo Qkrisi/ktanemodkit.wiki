@@ -1,6 +1,7 @@
 # KMGameplayRoom
 
 ```cs
+[DisallowMultipleComponent]
 public class KMGameplayRoom : KMRoom
 ```
 

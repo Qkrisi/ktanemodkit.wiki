@@ -1,6 +1,7 @@
 # KMHoldableSpawnPoint
 
 ```cs
+[DisallowMultipleComponent]
 public class KMHoldableSpawnPoint : MonoBehaviour
 ```
 

@@ -1,7 +1,7 @@
 # KMRoom
 
 ```cs
-public class KMRoom : MonoBehaviour
+public abstract class KMRoom : MonoBehaviour
 ```
 
 Superclass for room components ([[KMGameplayRoom]] and [[KMSetupRoom]])

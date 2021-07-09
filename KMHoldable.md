@@ -1,6 +1,7 @@
 # KMHoldable
 
 ```cs
+[DisallowMultipleComponent]
 public class KMHoldable : MonoBehaviour
 ```
 

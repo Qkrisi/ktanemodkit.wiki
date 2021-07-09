@@ -1,6 +1,7 @@
 # KMStatusLightParent
 
 ```cs
+[DisallowMultipleComponent]
 public class KMStatusLightParent : MonoBehaviour
 ```
 

@@ -1,6 +1,7 @@
 # KMAudio
 
 ```cs
+[DisallowMultipleComponent]
 public class KMAudio : MonoBehaviour
 ```
 

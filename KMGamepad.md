@@ -1,6 +1,7 @@
 # KMGamepad
 
 ```cs
+[DisallowMultipleComponent]
 public class KMGamepad : MonoBehaviour
 ```
 

@@ -1,6 +1,7 @@
 # KMNeedyModule
 
 ```cs
+[DisallowMultipleComponent]
 public class KMNeedyModule : MonoBehaviour
 ```
 

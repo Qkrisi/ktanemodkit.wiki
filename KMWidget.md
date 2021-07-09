@@ -1,6 +1,7 @@
 # KMWidget
 
 ```cs
+[DisallowMultipleComponent]
 public class KMWidget : MonoBehaviour
 ```
 

@@ -1,6 +1,7 @@
 # KMBombModule
 
 ```cs
+[DisallowMultipleComponent]
 public class KMBombModule : MonoBehaviour
 ```
 

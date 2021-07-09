@@ -1,6 +1,7 @@
 # KMSelectable
 
 ```cs
+[DisallowMultipleComponent]
 public class KMSelectable : MonoBehaviour
 ```
 

@@ -1,6 +1,7 @@
 # KMModuleBacking
 
 ```cs
+[DisallowMultipleComponent]
 public class KMModuleBacking : MonoBehaviour
 ```
 

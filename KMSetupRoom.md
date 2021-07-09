@@ -1,6 +1,7 @@
 # KMSetupRoom
 
 ```cs
+[DisallowMultipleComponent]
 public class KMSetupRoom : KMRoom
 ```
 

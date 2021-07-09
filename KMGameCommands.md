@@ -1,6 +1,7 @@
 # KMGameCommands
 
 ```cs
+[DisallowMultipleComponent]
 public class KMGameCommands : MonoBehaviour
 ```
 

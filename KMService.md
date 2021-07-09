@@ -1,6 +1,7 @@
 # KMService
 
 ```cs
+[DisallowMultipleComponent]
 public class KMService : MonoBehaviour
 ```
 

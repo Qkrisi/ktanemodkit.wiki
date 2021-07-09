@@ -1,6 +1,7 @@
 # KMModSettings
 
 ```cs
+[DisallowMultipleComponent]
 public class KMModSettings : MonoBehaviour
 ```
 

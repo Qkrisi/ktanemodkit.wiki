@@ -1,6 +1,7 @@
 # KMHighlightable
 
 ```cs
+[DisallowMultipleComponent]
 public class KMHighlightable : MonoBehaviour
 ```
 
