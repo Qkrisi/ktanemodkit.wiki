@@ -140,6 +140,8 @@ public Action OnDefocus;
 
 Called when a module is defocused, this is when a different selectable becomes the focus or the module has been backed out of.
 
+**CAUTION** The game calls this method twice when it should only do so once. To work around this issue, refer to the [Game Fixes manual](https://github.com/Qkrisi/ktanemodkit/wiki/GameFixes#the-double-kmselectableondefocus-call)!
+
 ****
 
 ```cs
@@ -190,7 +192,7 @@ Notifies the game that the children list has been updated.
 
 Selects the child (if) specified as the current selectable.
 
-**CAUTION** This is a very unreliable method, it's recommonded to add all the selectables to the module turning them off and on instead.
+**CAUTION** The game doesn't udpate the settings of children, so instantiated prefabs won't work with this method. To work around this issue, refer to the [GameFixes manual](https://github.com/Qkrisi/ktanemodkit/wiki/GameFixes#updatechildren-not-working-with-instantiated-prefabs)!
 
 ****
 

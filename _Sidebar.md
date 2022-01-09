@@ -32,6 +32,7 @@
 
 ## [[Helper scripts]]
 * [[Easing]]
+* [[GameFixes]]
 * [[GeneralExtensions]]
 * [[KMBombInfoExtensions]]
 * [[KMBossModule]]
