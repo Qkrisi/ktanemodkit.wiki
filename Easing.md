@@ -22,9 +22,6 @@ public static float OutQuad(float time, float start, float end, float duration)
 public static float InOutQuad(float time, float start, float end, float duration)
 ```
 
-![img](https://latex.codecogs.com/svg.image?\LARGE&space;\begin{matrix}\text{InQuad:&space;}&space;y&space;=&space;\frac{\Delta&space;t*t_c^2}{t^2}&plus;t_0&space;\\\text{OutQuad:&space;}&space;y&space;=&space;\frac{\Delta&space;t(t_c^2-2t_c)}{t^2}&plus;t_0&space;\\\text{InOutQuad:&space;}&space;y&space;=&space;\left\{\begin{matrix}\frac{2*\Delta&space;t*t_c^2}{t^2}&plus;t_0\text{,&space;if&space;}&space;\frac{2t_c}d&space;<&space;1&space;\\\frac{\Delta&space;t(4t_c(t_c-t-1)-t^2&plus;2t&plus;1)}{2t^2}&plus;t_0&space;\text{,&space;Otherwise}\end{matrix}\right.\end{matrix})
-
-
 Quadratic function
 
 ****
