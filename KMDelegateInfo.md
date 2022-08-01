@@ -59,6 +59,23 @@ The list of methods to be assigned to certain delegates.
 
 ****
 
+```cs
+public void OnBeforeSerialize()
+```
+
+Serialize `DelegateInfos` in order to pass its values to the game.
+
+****
+
+```cs
+public void OnAfterDeserialize()
+```
+
+Deserialize the got information into `DelegateInfos` (only in the game)
+
+
+****
+
 # `KMDelegateInfo.DelegateInfo`
 
 ```cs
