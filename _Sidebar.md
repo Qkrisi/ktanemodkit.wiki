@@ -31,21 +31,15 @@
 * [[KMWidget]]
 
 ## [[Helper scripts]]
+* [[AssemblyShare]]
 * [[Easing]]
 * [[GameFixes]]
 * [[GeneralExtensions]]
 * [[KMBombInfoExtensions]]
 * [[KMBossModule]]
 * [[KMColorblindMode]]
+* [[KMDelegateInfo]]
 * [[KMRuleSeedable]]
 * [[PrivateWhenPlayingAttribute]]
 * [[ReadOnlyWhenPlayingAttribute]]
 * [[ReflectionHelper]]
-
-## [KeepCoding](https://github.com/Emik03/KeepCoding/wiki)
-* [[KeepCoding Notes]]
-
-## [KTaNE Utilities](https://github.com/samfundev/KTANE-Utilities)
-
-## [Module Utils](https://github.com/Qkrisi/ktane-module-utils/wiki)
-* [[Module Utils Notes]]

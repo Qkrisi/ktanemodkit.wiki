@@ -1,6 +1,7 @@
 # KMMaterialInfo
 
 ```cs
+[AddComponentMenu("")]
 public class KMMaterialInfo : MonoBehaviour
 ```
 
