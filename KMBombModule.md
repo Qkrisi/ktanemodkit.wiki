@@ -65,4 +65,6 @@ Calling this will issue a strike.
 public int GetRuleGenerationSeed()
 ```
 
-Returns the random seed used to generate the rules for this game. Not currently used.
+**Obsolete:** Not used by the game. To implement rule seed, use [KMRuleSeedable](https://github.com/Qkrisi/ktanemodkit/wiki/KMRuleSeedable) instead.
+
+~~Returns the random seed used to generate the rules for the game.~~
