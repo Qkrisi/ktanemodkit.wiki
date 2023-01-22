@@ -69,7 +69,7 @@ public enum State
 
 Enumeration of game states (scenes)
 
-Values: `Gameplay`, `Setup`, `PostGame`, `Transitioning`, `Unlock` (tutorial), `Quiting`
+Values: `Gameplay`, `Setup`, `PostGame`, `Transitioning`, `Unlock` (tutorial), `Quitting`
 
 ****
 
