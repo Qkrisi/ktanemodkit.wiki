@@ -112,6 +112,14 @@ Return is whether it should drill in to children.
 ****
 
 ```cs
+public Action OnInteractEnded;
+```
+
+Called when a player is interacting with this selectable and releases the mouse or controller button.
+
+****
+
+```cs
 public Action OnHighlight;
 ```
 Called when the highlight is turned on.
