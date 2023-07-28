@@ -1,7 +1,5 @@
 # ReflectionHelper
 
-Namespace: `KModkit`
-
 ```cs
 public static class ReflectionHelper
 ```
