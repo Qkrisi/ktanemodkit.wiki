@@ -35,7 +35,7 @@ Play an existing game sound (or its override) at the given transform.
 public KMAudioRef PlaySoundAtTransformWithRef(string name, Transform transform)
 ```
 
-Play a sound from this mod at the given transform.
+Play a sound from this mod at the given transform. The sound will loop until the `StopSound` delegate of the returned `KMAudioRef` is called.
 
 The name of the sound should not include its extension!
 
