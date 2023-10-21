@@ -11,12 +11,29 @@ This component is used to handle module ignore lists. On these lists there are m
 ****
 
 ```cs
-public string[] GetIgnoredModules(KMBombModule module, string[] @default = null)
-public string[] GetIgnoredModules(string moduleDisplayName, string[] @default = null)
+public string[] GetIgnoredModuleIDs(KMBombModule module, string[] @default = null)
 ```
 
-Returns an array of module names that should be ignored.
+Returns an array of module IDs that should be ignored.
 
-If there's internet connection and the [Boss Module Manager](https://steamcommunity.com/workshop/filedetails/?id=1669095833) mod is enabled, it will return the ignore list set on the [Repository of Manual Pages](https://ktane.timwi.de).
+****
+
+```cs
+public string[] GetIgnoredModules(KMBombModule module, string[] @default = null, bool ids = false)
+```
+
+Returns an array of module names that should be ignored if `ids` is false, otherwise an array of module IDs that should be ignored.
+
+****
+
+```cs
+public string[] GetIgnoredModules(string moduleName, string[] @default = null, bool ids = false)
+```
+
+Returns an array of module names that should be ignored if `ids` is `false`, otherwise an array of module IDs that should be ignored based on the given module name or ID.
+
+****
+
+If there's internet connection and the [Boss Module Manager](https://steamcommunity.com/workshop/filedetails/?id=1669095833) mod is enabled, the returned arrays will be based on the ignore list set on the [Repository of Manual Pages](https://ktane.timwi.de/More/Ignore%20Table.html).
 
 Otherwise, it will return the specified `@default` array if it's not `null`, otherwise an empty array.
