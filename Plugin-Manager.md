@@ -10,4 +10,4 @@ To install a plugin, select the plugin you wish to use on the left hand side, an
 
 If you wish to add a plugin to the plugin manager for others to use, contact qkrisi on Discord (From the [KTANE Discord Server](https://discord.gg/K6uQMyBcYZ))
 
-Custom sources to install plugins from can be set by clicking on the "Edit sources" button in the plugin manager window. [Here's how you can create your own source.]()
+Custom sources to install plugins from can be set by clicking on the "Edit sources" button in the plugin manager window. [Here's how you can create your own source.](https://github.com/Qkrisi/ktanemodkit/wiki/Custom-Source)
