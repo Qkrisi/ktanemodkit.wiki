@@ -15,13 +15,11 @@ A basic Unity/C# knowledge is required.
 
 -[Visual Studio](https://visualstudio.microsoft.com/) (Windows/Mac)
 
--[MonoDevelop](https://www.monodevelop.com/) (Windows/Mac/Linux)
-
--[Rider](https://www.jetbrains.com/rider/) (Paid, Windows/Mac/Linux)
+-[Rider](https://www.jetbrains.com/rider/) (Windows/Mac/Linux)
 
 **To create a mod:**
 
-Open the modkit in Unity, then create the object for your mod. There are example models / mods in the `Examples` folder. Assign them the correct scripts from [[KMFramework]].
+Open the modkit in Unity, then create the object for your mod. There are example models / mods in the `Examples` folder (if you have installed the Examples plugin in `Keep Talking ModKit > Plugins`). Assign them the correct scripts from [[KMFramework]].
 
 To test out a module, add the `TestHarness` prefab from the `Assets/TestHarness` directory to the hierarchy, and press the play button.
 
