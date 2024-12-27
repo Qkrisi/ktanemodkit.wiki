@@ -137,7 +137,7 @@ public void SetNeedyTimeRemaining(float newTime)
 
 Changes the value of the countdown (seconds).
 
-This will have no effect if timer isn't active.
+This will have no effect if the timer isn't active.
 
 ****
 
