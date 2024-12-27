@@ -6,7 +6,7 @@ public class KMMission : ScriptableObject
 
 Represents a mission
 
-This class is a [ScriptableObject](https://docs.unity3d.com/Manual/class-ScriptableObject.html), to create an instance of it, use [ScriptableObject.CreateInstance](https://docs.unity3d.com/ScriptReference/ScriptableObject.CreateInstance.html)!
+This class is a [ScriptableObject](https://docs.unity3d.com/2017.4/Documentation/Manual/class-ScriptableObject.html), to create an instance of it, use [ScriptableObject.CreateInstance](https://docs.unity3d.com/2017.4/Documentation/ScriptReference/ScriptableObject.CreateInstance.html)!
 
 ****
 
