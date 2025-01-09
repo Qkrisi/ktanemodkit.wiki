@@ -51,7 +51,7 @@ public static void UpdateChildrenProperly(this KMSelectable selectable, KMSelect
 	<br>
 	The internal ModSelectable type has a method called "CopySettingsFromProxy" which copies the settings from the KMSelectable type to the ModSelectable type which are required for it to work properly.
 	<br>
-	On an instantiated prefab, these settings will most likely change (the one that really matters here is the parent setting), but the internal ModSelectable.OnUpdateChildren method would only update these settings if the selectable wouldn't have the ModSelectable component, but the component got added when the mod was laoded, thus the settings are never updated.
+	On an instantiated prefab, these settings will most likely change (the one that really matters here is the parent setting), but the internal ModSelectable.OnUpdateChildren method would only update these settings if the selectable wouldn't have the ModSelectable component, but the component got added when the mod was loaded, thus the settings are never updated.
 </details>
 
 [Reference](https://discord.com/channels/160061833166716928/201105291830493193/928755335626387516) ([KTANE Discord server](https://discord.gg/ktane))
